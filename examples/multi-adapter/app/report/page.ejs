@@ -1,0 +1,7 @@
+<h1><%= title %></h1>
+<p>Rendered by <code>xanix/ejs</code> with server props:</p>
+<ul>
+  <% items.forEach((item) => { %>
+    <li><strong><%= item.name %>:</strong> <%= item.value %></li>
+  <% }) %>
+</ul>
